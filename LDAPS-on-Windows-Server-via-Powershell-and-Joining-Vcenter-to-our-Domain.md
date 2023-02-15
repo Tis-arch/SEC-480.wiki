@@ -15,3 +15,34 @@
 ![image](https://user-images.githubusercontent.com/71024428/218892055-9d792766-d74d-4ffd-84fc-0721e5ba6444.png)
 
 ![image](https://user-images.githubusercontent.com/71024428/218892169-6352a01d-fdfa-455f-a80c-4f9fb6182d95.png)
+
+## Wrapping up VCenter Join
+
+### Ansible
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+
+cat >> ~/.ansible.cfg << EOF                                                               
+[defaults]
+host_key_checking = false
+EOF
+```
+
+### Powershell Command Line Dependencies and Libraries
+
+```
+sudo snap install powershell --classic
+pwsh #Open Powershell
+Write-Host $PSVersionTable
+Install-Module VMware.PowerCLI -Scope CurrentUser
+Get-Module VMware.PowerCLI -ListAvailable
+Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
+Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
+
+![image](https://user-images.githubusercontent.com/71024428/218894578-81aa090a-8f38-43f6-bf8c-107c79de14be.png)
+
+
