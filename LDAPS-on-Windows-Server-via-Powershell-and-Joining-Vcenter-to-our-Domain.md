@@ -42,6 +42,7 @@ Install-Module VMware.PowerCLI -Scope CurrentUser
 Get-Module VMware.PowerCLI -ListAvailable
 Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
 Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
+```
 
 ![image](https://user-images.githubusercontent.com/71024428/218894578-81aa090a-8f38-43f6-bf8c-107c79de14be.png)
 
