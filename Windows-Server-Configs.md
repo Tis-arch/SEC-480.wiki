@@ -35,3 +35,28 @@ Use the following for the Domain Name Server configs at your leisure. You can re
 * REMOVE RECORD (May vary slightly depending on type of record)
 
 `Remove-DnsServerResourceRecord -ZoneName "17.0.10.in-addr.arpa" -RRType "PTR" -Name "3" -RecordData "vcenter.john.local"`
+
+# RDP
+
+This will enable RDP so you can remotely use the machine.
+
+```
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server'-name "fDenyTSConnections" -Value 0
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
+
+# DHCP
+
+This will install DHCP, make a group and scope, get it to operate and attach it to our Domain Controller.
+
+```
+Install-WindowsFeature DHCP -IncludeManagementTools
+netsh dhcp add securitygroups
+Restart-Service dhcpserver
+Add-DHCPServerv4Scope -Name “ScopeOne” -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain john.local -DnsServer 10.0.17.4 -Router 10.0.17.2
+Add-DhcpServerInDC -DnsName john.local -IpAddress 10.0.17.4
+Restart-Service dhcpserver
+```
+
+These overall save a lot more time than the GUI... if you know what you're doing. Don't blindly follow these, dissect what correlates to your personal range and work from there.
