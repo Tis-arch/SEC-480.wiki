@@ -10,7 +10,7 @@ Next, we install git, as demonstrated here.
 
 ![image](https://user-images.githubusercontent.com/71024428/222023833-72db71d8-66fa-4d2d-bbab-45b7158ace1a.png)
 
-After configuring, change to the directory you added on the terminal.
+After configuring, change to the directory you added on the terminal. Once you've connected Git, `.code` will open VSCode straight from the line.
 
 # The Module
 
