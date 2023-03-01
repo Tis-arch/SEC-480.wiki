@@ -27,3 +27,8 @@ This is how we import a module to run with a simple keyword. Next, let's add one
 ![image](https://user-images.githubusercontent.com/71024428/222036664-795fb4cc-3856-46ab-ace6-c922a4a9b0b7.png)
 
 We can spiral these off to create clones of our VMs with PowerCLI. We can do this by working in tandem with the 480 driver utility created here, as well as the .json for saving our settings.
+
+# You can check my revisions but I forgot to drop the finished image in the video, oops.
+
+![image](https://user-images.githubusercontent.com/71024428/222049352-95cad507-648b-4ac1-b2f5-aa32016f19fb.png)
+
