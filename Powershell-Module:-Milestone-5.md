@@ -1,4 +1,4 @@
-**As of recent I've been falling a bit behind with my work schedule, so I've been working with the help of one Sarah-F for the creation of the code.**
+**I've been falling a bit behind timewise, so I've been working with a study buddy (up to the cloning bits), one Sarah-F for help authoring the be. [Their GitHub can be found here.](https://github.com/Sarah-F/NET-SEC-SYS-480-DevSecOps)**
 
 # Installing VSCode to XUbuntu
 
@@ -14,4 +14,16 @@ After configuring, change to the directory you added on the terminal.
 
 # The Module
 
-This module mostly consists of using PowerCLI to 
+This module mostly consists of using PowerCLI to create a script. In VSCode, we open the .psm that we added.
+
+![image](https://user-images.githubusercontent.com/71024428/222031291-4d947d33-16ed-400b-9ce1-b8d6994b1577.png)
+
+Do something like this after creating a function to run it in PowerShell. See how the profile points to the path of the module.
+
+![image](https://user-images.githubusercontent.com/71024428/222033858-9f4f8194-2075-487b-b170-582deee45956.png)
+
+This is how we import a module to run with a simple keyword. Next, let's add one that can connect to our VCenter server!
+
+![image](https://user-images.githubusercontent.com/71024428/222036664-795fb4cc-3856-46ab-ace6-c922a4a9b0b7.png)
+
+We can spiral these off to create clones of our VMs with PowerCLI. We can do this by working in tandem with the 480 driver utility created here, as well as the .json for saving our settings.
