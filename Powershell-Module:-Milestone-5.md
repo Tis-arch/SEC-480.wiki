@@ -18,7 +18,7 @@ This module mostly consists of using PowerCLI to create a script. In VSCode, we 
 
 ![image](https://user-images.githubusercontent.com/71024428/222031291-4d947d33-16ed-400b-9ce1-b8d6994b1577.png)
 
-Do something like this after creating a function to run it in PowerShell. See how the profile points to the path of the module.
+Do something like this after creating a function to run it in PowerShell. See how the profile points to the path of the module. By running $profile, we create a profile for VSCode to remember out directory to navigate to, if we send the proper command.
 
 ![image](https://user-images.githubusercontent.com/71024428/222033858-9f4f8194-2075-487b-b170-582deee45956.png)
 
