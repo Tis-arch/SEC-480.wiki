@@ -1,4 +1,4 @@
-**I've been falling a bit behind timewise, so I've been working with a study buddy (up to the cloning bits), one Sarah-F for help authoring the be. [Their GitHub can be found here.](https://github.com/Sarah-F/NET-SEC-SYS-480-DevSecOps)**
+**I've been falling a bit behind timewise, so I've been working with a study buddy (until we got to working with our own codes), one Sarah-F for help authoring this. [Their GitHub can be found here.](https://github.com/Sarah-F/NET-SEC-SYS-480-DevSecOps)**
 
 # Installing VSCode to XUbuntu
 
