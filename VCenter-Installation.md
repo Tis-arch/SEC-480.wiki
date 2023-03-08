@@ -17,3 +17,4 @@ Create your new SSO domain and finish things up. Now you have VCenter running, b
 
 # Add Data Center
 
+Once you navigate to VCenter, and click New Datacenter. Run through the steps by entering your SSO creds and use any lisence you have or use the evaluation. If DNS has been properly configured up until now, this is as straightforward as it gets.
